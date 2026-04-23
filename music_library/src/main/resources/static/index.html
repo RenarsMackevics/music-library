@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="topbar">
+            <h1>Music Library</h1>
+        </header>
+
+        <section id="mainView">
+            <div class="grid">
+                <div class="panel">
+                    <div class="panel-header">
+                        <h2>Albums</h2>
+                    </div>
+                    <div id="albumList" class="album-list"></div>
+                </div>
+
+                <div class="panel">
+                    <div class="panel-header">
+                        <h2>Add Album</h2>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="albumTitle">Title</label>
+                        <input id="albumTitle" type="text" placeholder="Album title">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="albumArtist">Artist</label>
+                        <input id="albumArtist" type="text" placeholder="Artist name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="albumYear">Year</label>
+                        <input id="albumYear" type="number" placeholder="Year">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="albumImageUrl">Image URL</label>
+                        <input id="albumImageUrl" type="text" placeholder="https://...">
+                    </div>
+
+                    <button class="primary-btn" onclick="addAlbum()">Add Album</button>
+                </div>
+            </div>
+        </section>
+
+     
+        <section id="albumView" class="hidden">
+            <div class="album-view-header">
+                <button class="secondary-btn" onclick="goBack()">← Back</button>
+            </div>
+
+            <div id="selectedAlbumInfo" class="selected-album-card"></div>
+
+            <div class="grid">
+                <div class="panel">
+                    <div class="panel-header">
+                        <h2>Tracks</h2>
+                    </div>
+                    <div id="trackList" class="track-list"></div>
+                </div>
+
+                <div class="panel">
+                    <div class="panel-header">
+                        <h2>Add Track</h2>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="trackTitle">Title</label>
+                        <input id="trackTitle" type="text" placeholder="Track title">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="trackDuration">Duration (seconds)</label>
+                        <input id="trackDuration" type="number" placeholder="180">
+                    </div>
+
+                    <button class="primary-btn" onclick="addTrack()">Add Track</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
